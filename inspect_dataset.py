@@ -1,4 +1,3 @@
-"""Buoc 1: chi doc va kiem tra cau truc dataset, khong sua du lieu."""
 
 import json
 from collections import Counter

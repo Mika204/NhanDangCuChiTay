@@ -1,4 +1,3 @@
-"""Chuan bi HOG va train/so sanh validation."""
 
 import csv
 import argparse

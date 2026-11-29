@@ -1,4 +1,3 @@
-"""Buoc 8: danh gia test va xuat model da chon bang validation."""
 
 import csv
 import hashlib

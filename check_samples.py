@@ -1,4 +1,3 @@
-"""Buoc 5: kiem tra 10 anh ngau nhien moi class, chua train."""
 
 import argparse
 import csv

@@ -1,4 +1,3 @@
-"""HOG la mac dinh; Hu Moments va hinh hoc danh cho thu nghiem combined."""
 
 import argparse
 import json
