@@ -1,3 +1,4 @@
+"""Thu crop va hien thi pipeline tien xu ly tren mot anh."""
 
 import json
 import math
